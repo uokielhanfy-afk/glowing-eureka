@@ -1,0 +1,16 @@
+{
+    "webexe_settings": {
+        "blacklist": "",
+        "custom_script": "",
+        "download_dir": "C:/Users/power/OneDrive/Desktop",
+        "export_dir": "output",
+        "force_download": true,
+        "nw_compression_level": 0,
+        "output_pattern": "",
+        "sdk_build": true,
+        "uncompressed_folder": false,
+        "whitelist": "",
+        "windows-x32": true,
+        "windows-x64": true
+    }
+}

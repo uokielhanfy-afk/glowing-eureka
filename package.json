@@ -1,0 +1,65 @@
+{
+    "app_name": "ERP",
+    "author": "Antigravity",
+    "build": {
+        "appId": "com.proerp.app",
+        "directories": {
+            "buildResources": "build",
+            "output": "dist"
+        },
+        "nsis": {
+            "allowToChangeInstallationDirectory": true,
+            "createDesktopShortcut": true,
+            "createStartMenuShortcut": true,
+            "oneClick": false,
+            "shortcutName": "ProERP"
+        },
+        "productName": "ProERP",
+        "win": {
+            "icon": "build/icon.png",
+            "target": "nsis"
+        }
+    },
+    "description": "ProERP Desktop Application",
+    "devDependencies": {
+        "electron": "^29.1.5",
+        "electron-builder": "^24.13.3",
+        "electron-packager": "^17.1.2",
+        "electron-winstaller": "^5.4.0",
+        "png-to-ico": "^3.0.1",
+        "sharp": "^0.34.5"
+    },
+    "domain": "https://nexcodexsystem.netlify.app/",
+    "license": "ISC",
+    "main": "main.js",
+    "name": "proerp",
+    "nodejs": true,
+    "scripts": {
+        "build": "electron-builder --win",
+        "start": "electron ."
+    },
+    "version": "1.0.0",
+    "webexe_settings": {
+        "download_dir": "C:/Users/power/OneDrive/Desktop/برنامج ادارة مخزون",
+        "force_download": true,
+        "nw_compression_level": 0,
+        "sdk_build": true,
+        "uncompressed_folder": false,
+        "windows-x32": true,
+        "windows-x64": true
+    },
+    "webkit": {},
+    "window": {
+        "as_desktop": true,
+        "exe_icon": "growth.png",
+        "frame": true,
+        "icon": "build/icon.png",
+        "id": "ERP",
+        "mac_icon": "growth.png",
+        "resizable": true,
+        "show": true,
+        "show_in_taskbar": true,
+        "title": "ERP",
+        "visible": true
+    }
+}
